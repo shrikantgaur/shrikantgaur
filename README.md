@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shrikantgaur/shrikantgaur/main/assets/banner.png" width="100%" alt="Banner"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Shri Kant Gaur</h1>
 <h3 align="center">Full Stack Developer | React.js · PHP (Symfony) · WordPress · Shopify · Node.js</h3>
 
