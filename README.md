@@ -21,44 +21,42 @@ I'm a Full Stack Developer based in Chandigarh, India, with **5+ years of experi
 - 🔭 Currently working on scalable web apps with **Symfony + React.js**
 - 🌱 Learning **Node.js, Express.js, MongoDB, TypeScript, Next.js**
 - 🛠️ Creator of published WordPress plugins, a Chrome extension, and open-source tools
-- 📫 Reach me at **shrikantgaur05@gmail.com**
 
 ---
 
 ## 🧰 Tech Stack
 
 **Frontend:**
-![React](https://img.shields.io/badge/-React.js-61DAFB?style=flat-square\&logo=react\&logoColor=black)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square\&logo=bootstrap\&logoColor=white)
+![React](https://img.shields.io/badge/-React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
 **Backend:**
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)
-![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square\&logo=symfony\&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square\&logo=express\&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
 
 **Databases:**
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 **CMS & eCommerce:**
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square\&logo=wordpress\&logoColor=white)
-![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square\&logo=shopify\&logoColor=white)
-![Magento 2](https://img.shields.io/badge/-Magento_2-EE672F?style=flat-square\&logo=magento\&logoColor=white)
-![PrestaShop](https://img.shields.io/badge/-PrestaShop-DF0067?style=flat-square\&logo=prestashop\&logoColor=white)
-![Squarespace](https://img.shields.io/badge/-Squarespace-000000?style=flat-square\&logo=squarespace\&logoColor=white)
-![Wix](https://img.shields.io/badge/-Wix-0C6EFC?style=flat-square\&logo=wix\&logoColor=white)
+![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![Magento 2](https://img.shields.io/badge/-Magento_2-EE672F?style=flat-square&logo=magento&logoColor=white)
+![PrestaShop](https://img.shields.io/badge/-PrestaShop-DF0067?style=flat-square&logo=prestashop&logoColor=white)
+![Squarespace](https://img.shields.io/badge/-Squarespace-000000?style=flat-square&logo=squarespace&logoColor=white)
+![Wix](https://img.shields.io/badge/-Wix-0C6EFC?style=flat-square&logo=wix&logoColor=white)
 
 **Tools & Development:**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)
-
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 **Mobile Development:**
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -66,6 +64,8 @@ I'm a Full Stack Developer based in Chandigarh, India, with **5+ years of experi
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Riverpod](https://img.shields.io/badge/-Riverpod-4F46E5?style=flat-square)
 ![Isar](https://img.shields.io/badge/-Isar-00C853?style=flat-square)
+
+---
 
 ### 💼 Experience
 
@@ -91,6 +91,7 @@ I'm a Full Stack Developer based in Chandigarh, India, with **5+ years of experi
 #### 🔌 WordPress Plugins (Published)
 | Project | Description |
 |---|---|
+| 👍 **[Shrikant Article Engagement](https://wordpress.org/plugins/shrikant-article-engagement/)** | Lightweight 1-click likes, email-optional guest comments, privacy-friendly social sharing bar, and mobile sticky action bar for WordPress articles. [WordPress.org](https://wordpress.org/plugins/shrikant-article-engagement/) · [GitHub](https://github.com/shrikantgaur/shrikant-article-engagement) |
 | 🌟 **[Shrikant Social Post Builder](https://wordpress.org/plugins/shrikant-social-post-builder/)** | Compiles and formats multiple WordPress posts into ready-to-share social media messages in one click. [WordPress.org](https://wordpress.org/plugins/shrikant-social-post-builder/) · [GitHub](https://github.com/shrikantgaur/shrikant-social-post-builder) |
 | 📰 **[SK ePaper Manager](https://wordpress.org/plugins/sk-epaper-manager/)** | Lightweight ePaper system to publish and display digital newspapers/magazines page-by-page from images or PDFs. [WordPress.org](https://wordpress.org/plugins/sk-epaper-manager/) · [GitHub](https://github.com/shrikantgaur/sk-epaper-manager) |
 | 🔗 **[Shrikant Short Links](https://wordpress.org/plugins/shrikant-short-links/)** | Self-hosted branded URL shortener for WordPress with click analytics, A/B split redirects, password-protected links, expiry limits, UTM builder, and CSV export. [WordPress.org](https://wordpress.org/plugins/shrikant-short-links/) · [GitHub](https://github.com/shrikantgaur/shrikant-short-links) |
