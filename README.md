@@ -130,7 +130,6 @@ Hindi (Native) · Punjabi (Advanced) · English (Professional Working Proficienc
 ### 📫 Let's Connect
 I'm open to full-time roles and freelance collaborations. Feel free to reach out:
 
-- 📧 **Email:** [shrikantgaur05@gmail.com](mailto:shrikantgaur05@gmail.com)
 - 💼 **LinkedIn:** [shri-kant-gaur-717476171](https://www.linkedin.com/in/shri-kant-gaur-717476171)
 - 🌐 **WordPress.org:** [shrikantgaur](https://profiles.wordpress.org/shrikantgaur)
 
