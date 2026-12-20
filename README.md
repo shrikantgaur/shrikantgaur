@@ -1,136 +1,120 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/shrikantgaur/shrikantgaur/main/assets/banner.png" width="100%" alt="Banner"/>
 </p>
-
+ 
 <h1 align="center">Hi 👋, I'm Shri Kant Gaur</h1>
-<h3 align="center">Full Stack Developer | React.js · PHP (Symfony) · WordPress · Shopify · Node.js</h3>
-
+<h3 align="center">Senior Full Stack Developer · WordPress · PHP · React</h3>
+ 
 <p align="center">
-  <!-- <img src="https://img.shields.io/badge/Available_for-Freelance-brightgreen?style=flat"/> -->
+  🚀 I build and ship plugins, themes & browser tools that real people use
+</p>
+ 
+<p align="center">
   <a href="https://www.linkedin.com/in/shri-kant-gaur-717476171"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin"/></a>
   <a href="mailto:shrikantgaur05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail"/></a>
   <a href="https://profiles.wordpress.org/shrikantgaur"><img src="https://img.shields.io/badge/WordPress.org-Profile-21759B?style=flat&logo=wordpress"/></a>
 </p>
-
+ 
 ---
-
+ 
+### 📈 By the Numbers
+ 
+<p align="center">
+  <a href="https://profiles.wordpress.org/shrikantgaur"><img src="https://img.shields.io/badge/WordPress.org_Plugins-6-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
+  <a href="https://wordpress.org/themes/shrikant-school/"><img src="https://img.shields.io/badge/Block_Theme-1-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
+  <a href="https://chromewebstore.google.com/detail/convert-case/mlobafnpokfapgphegejgfmbbfkeokdc"><img src="https://img.shields.io/badge/Chrome_Extensions-2-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</p>
+<p align="center">
+  <a href="https://wordpress.org/plugins/sk-epaper-manager/"><img src="https://img.shields.io/badge/SK_ePaper_Manager-100%2B_Active_Installs_·_★_5.0-2EA44F?style=for-the-badge"/></a>
+  <a href="https://wordpress.org/themes/shrikant-school/"><img src="https://img.shields.io/badge/Shrikant_School_Theme-20%2B_Active_Installs-2EA44F?style=for-the-badge"/></a>
+</p>
+ 
+---
+ 
 ### 🧑‍💻 About Me
-
-I'm a Full Stack Developer based in Chandigarh, India, with **5+ years of experience** building web applications, e-commerce solutions, and custom integrations. I specialize in **PHP (Symfony), React.js, WordPress, and Shopify**, and I'm currently expanding into **Node.js, Express.js, MongoDB, TypeScript, and Next.js** to work full-stack across the MERN ecosystem.
-
-- 🔭 Currently working on scalable web apps with **Symfony + React.js**
-- 🌱 Learning **Node.js, Express.js, MongoDB, TypeScript, Next.js**
-- 🛠️ Creator of published WordPress plugins, a Chrome extension, and open-source tools
-
+ 
+Full Stack Developer based in Chandigarh, India, with **5+ years** of building web apps, e-commerce systems and custom integrations. I work with **PHP (Symfony, WordPress)** on the backend and **React.js** on the frontend, and I like owning a product end to end, from idea to release to user support.
+ 
+- 🚀 **6 plugins + 1 block theme on WordPress.org** and **2 Chrome extensions on the Chrome Web Store**, all versioned and maintained
+- 🏆 **SK ePaper Manager** is used on **100+ live sites** with a **5.0★ rating**, and the **Shrikant School** theme on **20+ sites**
+- 🔌 **Integrations:** Shopify apps, Akeneo PIM → Odoo ERP, Magento 2, REST APIs
+- 🌱 **Leveling up in:** TypeScript, Next.js and automated testing
+ 
 ---
-
-## 🧰 Tech Stack
-
+ 
+### 🌟 Shipped Products
+ 
+#### 🔌 WordPress Plugins
+| Plugin | What it does | Stats | Links |
+|---|---|---|---|
+| 📰 **SK ePaper Manager** ⭐ | Publish digital newspapers and magazines page by page from images or PDFs. Block-theme ready, with stats and developer hooks | ![Installs](https://img.shields.io/wordpress/plugin/installs/sk-epaper-manager?style=flat-square&label=installs&color=2EA44F) ![Rating](https://img.shields.io/wordpress/plugin/rating/sk-epaper-manager?style=flat-square&color=F5A623) ![Version](https://img.shields.io/wordpress/plugin/v/sk-epaper-manager?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/sk-epaper-manager/) · [GitHub](https://github.com/shrikantgaur/sk-epaper-manager) |
+| 👍 **Article Engagement** | 1-click likes, email-optional guest comments, privacy-friendly share bar and mobile sticky action bar, with a REST API for apps | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-article-engagement?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-article-engagement/) · [GitHub](https://github.com/shrikantgaur/shrikant-article-engagement) |
+| 🔗 **Short Links** | Self-hosted branded URL shortener with click analytics, A/B split redirects, password links, expiry, UTM builder and CSV export | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-short-links?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-short-links/) · [GitHub](https://github.com/shrikantgaur/shrikant-short-links) |
+| ✍️ **Social Post Builder** | Turns multiple WordPress posts into ready-to-share social media messages in one click | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-social-post-builder?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-social-post-builder/) · [GitHub](https://github.com/shrikantgaur/shrikant-social-post-builder) |
+| 🌐 **Newsglot** | Multilingual news toolkit for WordPress news sites | ![Version](https://img.shields.io/wordpress/plugin/v/newsglot-multilingual-news-toolkit?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/newsglot-multilingual-news-toolkit/) |
+| 📊 **Visitor Tracker** | Lightweight visitor tracking for WordPress sites | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-visitor-tracker?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-visitor-tracker/) |
+ 
+#### 🎨 WordPress Theme
+| Theme | What it does | Stats | Links |
+|---|---|---|---|
+| 🏫 **Shrikant School** | Full-site-editing block theme for preschools, schools and learning centers: ready-made patterns for programs, teachers, testimonials, FAQs, stats and news, with 4 color palettes and 2 typography presets | ![Installs](https://img.shields.io/wordpress/theme/installs/shrikant-school?style=flat-square&label=installs&color=2EA44F) ![Version](https://img.shields.io/wordpress/theme/v/shrikant-school?style=flat-square) | [WordPress.org](https://wordpress.org/themes/shrikant-school/) · [Live Preview](https://wordpress.org/themes/shrikant-school/preview/) |
+ 
+#### 🧩 Chrome Extensions & Dev Tools
+| Project | What it does | Links |
+|---|---|---|
+| 🔤 **Convert Case** | Converts text between 10+ case styles with copy, export and history | [Chrome Web Store](https://chromewebstore.google.com/detail/convert-case/mlobafnpokfapgphegejgfmbbfkeokdc) · [GitHub](https://github.com/shrikantgaur/convert-case-extension) |
+| 🖼️ **Image Finder** | Lists every image on a page with URL, size and alt text | [Chrome Web Store](https://chromewebstore.google.com/detail/image-finder/dkdgaphibndmoiknlpiijkgkcfddoljb) · [GitHub](https://github.com/shrikantgaur/chrome-image-finder) |
+| 🧰 **JSON Formatter+** | Local-first JSON tree viewer with API request inspector, JWT decoder, timestamp converter and one-click TypeScript interface generation (Manifest V3) | [GitHub](https://github.com/shrikantgaur/json-formatter-plus) |
+| 🎯 **DropQuiz** | Falling-word quiz game for vocabulary, dev basics, GK and quick maths | [Live Demo](https://shrikantgaur.github.io/drop-quiz/) · [GitHub](https://github.com/shrikantgaur/drop-quiz) |
+ 
+---
+ 
+### 🧰 Tech I Work With
+ 
+**Backend:**
+![PHP](https://img.shields.io/badge/-PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
+![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![WordPress](https://img.shields.io/badge/-WordPress_Plugins_%26_Block_Themes-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![REST APIs](https://img.shields.io/badge/-REST_APIs-555555?style=flat-square)
+![Composer](https://img.shields.io/badge/-Composer-885630?style=flat-square&logo=composer&logoColor=white)
+ 
 **Frontend:**
 ![React](https://img.shields.io/badge/-React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-**Backend:**
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-
-**Databases:**
+![Chrome Extensions](https://img.shields.io/badge/-Chrome_Extensions_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+ 
+**Data & E-commerce:**
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**CMS & eCommerce:**
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
 ![Magento 2](https://img.shields.io/badge/-Magento_2-EE672F?style=flat-square&logo=magento&logoColor=white)
-![PrestaShop](https://img.shields.io/badge/-PrestaShop-DF0067?style=flat-square&logo=prestashop&logoColor=white)
-![Squarespace](https://img.shields.io/badge/-Squarespace-000000?style=flat-square&logo=squarespace&logoColor=white)
-![Wix](https://img.shields.io/badge/-Wix-0C6EFC?style=flat-square&logo=wix&logoColor=white)
-
-**Tools & Development:**
+ 
+**Tools:**
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-**Mobile Development:**
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Riverpod](https://img.shields.io/badge/-Riverpod-4F46E5?style=flat-square)
-![Isar](https://img.shields.io/badge/-Isar-00C853?style=flat-square)
-
+ 
 ---
-
+ 
 ### 💼 Experience
-
-**Senior Software Developer — GeekyBones** (Mohali) · *Dec 2022 – Present*
-- Develop scalable web applications using Symfony and React.js
-- Build responsive UIs and integrate REST APIs
-- Deliver custom WordPress and Shopify solutions for clients
-
-**Web Developer — Kbizsoft Solutions** (Mohali) · *Mar 2021 – Dec 2022*
-- Developed custom WordPress and Shopify themes and plugins
-- Built a Shopify API application for ticket booking
-- Integrated Akeneo PIM with Odoo ERP via REST APIs
-
-**Web Developer — Avaptech Solutions** (Mohali) · *Jan 2020 – Feb 2021*
-- Worked on Core PHP, WordPress, Shopify, and JavaScript projects
-- Customized Magento 2 and PrestaShop modules and themes
-- Improved website performance and usability
-
+ 
+**Senior Software Developer, GeekyBones** (Mohali) · *Dec 2022 – Present*<br>
+Scalable web apps with Symfony + React.js, REST API integrations, custom WordPress and Shopify solutions.
+ 
+**Web Developer, Kbizsoft Solutions** (Mohali) · *Mar 2021 – Dec 2022*<br>
+Custom WordPress/Shopify themes and plugins, a Shopify ticket-booking API app, and Akeneo PIM → Odoo ERP integration.
+ 
+**Web Developer, Avaptech Solutions** (Mohali) · *Jan 2020 – Feb 2021*<br>
+Core PHP, WordPress and Shopify projects; Magento 2 and PrestaShop module customization.
+ 
 ---
-
-### 🚀 Featured Projects
-
-#### 🔌 WordPress Plugins (Published)
-| Project | Description |
-|---|---|
-| 👍 **[Shrikant Article Engagement](https://wordpress.org/plugins/shrikant-article-engagement/)** | Lightweight 1-click likes, email-optional guest comments, privacy-friendly social sharing bar, and mobile sticky action bar for WordPress articles. [WordPress.org](https://wordpress.org/plugins/shrikant-article-engagement/) · [GitHub](https://github.com/shrikantgaur/shrikant-article-engagement) |
-| 🌟 **[Shrikant Social Post Builder](https://wordpress.org/plugins/shrikant-social-post-builder/)** | Compiles and formats multiple WordPress posts into ready-to-share social media messages in one click. [WordPress.org](https://wordpress.org/plugins/shrikant-social-post-builder/) · [GitHub](https://github.com/shrikantgaur/shrikant-social-post-builder) |
-| 📰 **[SK ePaper Manager](https://wordpress.org/plugins/sk-epaper-manager/)** | Lightweight ePaper system to publish and display digital newspapers/magazines page-by-page from images or PDFs. [WordPress.org](https://wordpress.org/plugins/sk-epaper-manager/) · [GitHub](https://github.com/shrikantgaur/sk-epaper-manager) |
-| 🔗 **[Shrikant Short Links](https://wordpress.org/plugins/shrikant-short-links/)** | Self-hosted branded URL shortener for WordPress with click analytics, A/B split redirects, password-protected links, expiry limits, UTM builder, and CSV export. [WordPress.org](https://wordpress.org/plugins/shrikant-short-links/) · [GitHub](https://github.com/shrikantgaur/shrikant-short-links) |
-
-#### 🧩 Open Source Tools & Chrome Extensions
-| Project | Stack | Description |
-|---|---|---|
-| 🧰 **[JSON Formatter+](https://github.com/shrikantgaur/json-formatter-plus)** | Chrome Extension (Manifest V3), JS | Privacy-focused, local-first Chrome extension that turns raw JSON into a searchable tree view, with a live API request inspector, JWT decoder, timestamp converter, and one-click TypeScript interface generation |
-| 🔤 **[Convert Case](https://chromewebstore.google.com/detail/convert-case/mlobafnpokfapgphegejgfmbbfkeokdc)** | Chrome Extension, JS | Instantly converts text between 10+ case styles — UPPERCASE, camelCase, snake_case, kebab-case, and more — with clipboard copy, export, and history. [Chrome Web Store](https://chromewebstore.google.com/detail/convert-case/mlobafnpokfapgphegejgfmbbfkeokdc) · [GitHub](https://github.com/shrikantgaur/convert-case-extension) |
-| 🖼️ **[Image Finder](https://chromewebstore.google.com/detail/image-finder/dkdgaphibndmoiknlpiijkgkcfddoljb)** | Chrome Extension, JS | Finds, views, and analyzes every image on a webpage — showing URLs, sizes, and alt text in one simple interface. [Chrome Web Store](https://chromewebstore.google.com/detail/image-finder/dkdgaphibndmoiknlpiijkgkcfddoljb) · [GitHub](https://github.com/shrikantgaur/chrome-image-finder) |
-| 🎯 **[DropQuiz](https://github.com/shrikantgaur/drop-quiz)** | HTML, CSS, JavaScript | Interactive falling-word quiz game covering vocabulary, dev basics, GK, and quick maths. [Live Demo](https://shrikantgaur.github.io/drop-quiz/) |
-
-#### 💻 Full Stack / Other Projects
-| Project | Stack | Description |
-|---|---|---|
-| **MERN E-Commerce Application** | MongoDB, Express.js, React.js, Node.js | Full-stack e-commerce platform with product catalog, cart, and order flow |
-| **Shopify Ticket Booking App** | Shopify API, REST | Custom Shopify app for booking event/travel tickets |
-| **Akeneo → Odoo Integration** | PHP, REST APIs | Automated product data synchronization between Akeneo PIM and Odoo ERP |
-| **[React Node CRUD App](https://github.com/shrikantgaur/react-node-crud-app)** | React.js, Node.js | Sample CRUD application demonstrating full-stack fundamentals |
-| **[RoamOne](https://github.com/shrikantgaur/roamone)** | HTML, JS | Travel-focused web application |
-
----
-
-### 🗣️ Languages
-Hindi (Native) · Punjabi (Advanced) · English (Professional Working Proficiency)
-
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=shrikantgaur&show_icons=true&theme=github_dark&hide_border=true" />
-</p>
-
----
-
+ 
 ### 📫 Let's Connect
-I'm open to full-time roles and freelance collaborations. Feel free to reach out:
-
-- 💼 **LinkedIn:** [shri-kant-gaur-717476171](https://www.linkedin.com/in/shri-kant-gaur-717476171)
-- 🌐 **WordPress.org:** [shrikantgaur](https://profiles.wordpress.org/shrikantgaur)
-
-Let's build something great together! 🚀
+Always happy to talk about WordPress, PHP/Symfony, React and building developer tools.
+ 
+- 💼 [LinkedIn](https://www.linkedin.com/in/shri-kant-gaur-717476171)
+- 🌐 [WordPress.org](https://profiles.wordpress.org/shrikantgaur)
+- ✉️ shrikantgaur05@gmail.com
+ 
+<sub>Languages: Hindi (Native) · Punjabi (Advanced) · English (Professional)</sub>
+ 
