@@ -3,10 +3,10 @@
 </p>
  
 <h1 align="center">Hi 👋, I'm Shri Kant Gaur</h1>
-<h3 align="center">Senior Full Stack Developer · WordPress · PHP · React</h3>
+<h3 align="center">Senior Full Stack Developer · Symfony · React · WordPress</h3>
  
 <p align="center">
-  🚀 I build and ship plugins, themes & browser tools that real people use
+  🚀 E-commerce development with Symfony & React, plus WordPress plugins and browser tools of my own
 </p>
  
 <p align="center">
@@ -33,7 +33,7 @@
  
 ### 🧑‍💻 About Me
  
-Full Stack Developer based in Chandigarh, India, with **5+ years** of building web apps, e-commerce systems and custom integrations. I work with **PHP (Symfony, WordPress)** on the backend and **React.js** on the frontend, and I like owning a product end to end, from idea to release to user support.
+Full Stack Developer based in Chandigarh, India, with **6+ years** of experience. For the last **4 years** I have been working on an ongoing **e-commerce platform built with Symfony and React.js**. In my own time I build WordPress plugins and browser tools, and I like owning a product end to end, from idea to release to user support.
  
 - 🚀 **7 plugins + 1 block theme on WordPress.org** and **2 Chrome extensions on the Chrome Web Store**, all versioned and maintained
 - 🏆 **SK ePaper Manager** is used on **100+ live sites** with a **5.0★ rating**, and the **Shrikant School** theme on **30+ sites**
@@ -60,9 +60,10 @@ Full Stack Developer based in Chandigarh, India, with **5+ years** of building w
 |---|---|---|---|
 | 🏫 **Shrikant School** | Full-site-editing block theme for preschools, schools and learning centers: ready-made patterns for programs, teachers, testimonials, FAQs, stats and news, with 4 color palettes and 2 typography presets | ![Installs](https://img.shields.io/wordpress/theme/installs/shrikant-school?style=flat-square&label=installs&color=2EA44F) ![Version](https://img.shields.io/wordpress/theme/v/shrikant-school?style=flat-square) | [WordPress.org](https://wordpress.org/themes/shrikant-school/) · [Live Preview](https://wordpress.org/themes/shrikant-school/preview/) |
  
-#### 🧩 Chrome Extensions & Dev Tools
+#### 🧩 Web Apps, Chrome Extensions & Dev Tools
 | Project | What it does | Links |
 |---|---|---|
+| 🎓 **EasyQuiz** | Quiz platform in Hindi and English with flashcards, classrooms and live multiplayer rooms. Built with Node.js, Express, React, MySQL and Socket.io | Private repo |
 | 🔤 **Convert Case** | Converts text between 10+ case styles with copy, export and history | [Chrome Web Store](https://chromewebstore.google.com/detail/convert-case/mlobafnpokfapgphegejgfmbbfkeokdc) · [GitHub](https://github.com/shrikantgaur/convert-case-extension) |
 | 🖼️ **Image Finder** | Lists every image on a page with URL, size and alt text | [Chrome Web Store](https://chromewebstore.google.com/detail/image-finder/dkdgaphibndmoiknlpiijkgkcfddoljb) · [GitHub](https://github.com/shrikantgaur/chrome-image-finder) |
 | 🧰 **JSON Formatter+** | Local-first JSON tree viewer with API request inspector, JWT decoder, timestamp converter and one-click TypeScript interface generation (Manifest V3) | [GitHub](https://github.com/shrikantgaur/json-formatter-plus) |
@@ -76,6 +77,8 @@ Full Stack Developer based in Chandigarh, India, with **5+ years** of building w
 ![PHP](https://img.shields.io/badge/-PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
 ![WordPress](https://img.shields.io/badge/-WordPress_Plugins_%26_Block_Themes-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/-REST_APIs-555555?style=flat-square)
 ![Composer](https://img.shields.io/badge/-Composer-885630?style=flat-square&logo=composer&logoColor=white)
  
@@ -100,7 +103,7 @@ Full Stack Developer based in Chandigarh, India, with **5+ years** of building w
 ### 💼 Experience
  
 **Senior Software Developer, GeekyBones** (Mohali) · *Dec 2022 – Present*<br>
-Scalable web apps with Symfony + React.js, REST API integrations, custom WordPress and Shopify solutions.
+Ongoing e-commerce platform with Symfony + React.js, REST API integrations, custom WordPress and Shopify solutions.
  
 **Web Developer, Kbizsoft Solutions** (Mohali) · *Mar 2021 – Dec 2022*<br>
 Custom WordPress/Shopify themes and plugins, a Shopify ticket-booking API app, and Akeneo PIM → Odoo ERP integration.
