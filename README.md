@@ -20,13 +20,13 @@
 ### 📈 By the Numbers
  
 <p align="center">
-  <a href="https://profiles.wordpress.org/shrikantgaur"><img src="https://img.shields.io/badge/WordPress.org_Plugins-6-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
+  <a href="https://profiles.wordpress.org/shrikantgaur"><img src="https://img.shields.io/badge/WordPress.org_Plugins-7-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
   <a href="https://wordpress.org/themes/shrikant-school/"><img src="https://img.shields.io/badge/Block_Theme-1-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
   <a href="https://chromewebstore.google.com/detail/convert-case/mlobafnpokfapgphegejgfmbbfkeokdc"><img src="https://img.shields.io/badge/Chrome_Extensions-2-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 <p align="center">
   <a href="https://wordpress.org/plugins/sk-epaper-manager/"><img src="https://img.shields.io/badge/SK_ePaper_Manager-100%2B_Active_Installs_·_★_5.0-2EA44F?style=for-the-badge"/></a>
-  <a href="https://wordpress.org/themes/shrikant-school/"><img src="https://img.shields.io/badge/Shrikant_School_Theme-20%2B_Active_Installs-2EA44F?style=for-the-badge"/></a>
+  <a href="https://wordpress.org/themes/shrikant-school/"><img src="https://img.shields.io/badge/Shrikant_School_Theme-30%2B_Active_Installs-2EA44F?style=for-the-badge"/></a>
 </p>
  
 ---
@@ -35,8 +35,8 @@
  
 Full Stack Developer based in Chandigarh, India, with **5+ years** of building web apps, e-commerce systems and custom integrations. I work with **PHP (Symfony, WordPress)** on the backend and **React.js** on the frontend, and I like owning a product end to end, from idea to release to user support.
  
-- 🚀 **6 plugins + 1 block theme on WordPress.org** and **2 Chrome extensions on the Chrome Web Store**, all versioned and maintained
-- 🏆 **SK ePaper Manager** is used on **100+ live sites** with a **5.0★ rating**, and the **Shrikant School** theme on **20+ sites**
+- 🚀 **7 plugins + 1 block theme on WordPress.org** and **2 Chrome extensions on the Chrome Web Store**, all versioned and maintained
+- 🏆 **SK ePaper Manager** is used on **100+ live sites** with a **5.0★ rating**, and the **Shrikant School** theme on **30+ sites**
 - 🔌 **Integrations:** Shopify apps, Akeneo PIM → Odoo ERP, Magento 2, REST APIs
 - 🌱 **Leveling up in:** TypeScript, Next.js and automated testing
  
@@ -47,12 +47,13 @@ Full Stack Developer based in Chandigarh, India, with **5+ years** of building w
 #### 🔌 WordPress Plugins
 | Plugin | What it does | Stats | Links |
 |---|---|---|---|
-| 📰 **SK ePaper Manager** ⭐ | Publish digital newspapers and magazines page by page from images or PDFs. Block-theme ready, with stats and developer hooks | ![Installs](https://img.shields.io/wordpress/plugin/installs/sk-epaper-manager?style=flat-square&label=installs&color=2EA44F) ![Rating](https://img.shields.io/wordpress/plugin/rating/sk-epaper-manager?style=flat-square&color=F5A623) ![Version](https://img.shields.io/wordpress/plugin/v/sk-epaper-manager?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/sk-epaper-manager/) · [GitHub](https://github.com/shrikantgaur/sk-epaper-manager) |
+| 📰 **SK ePaper Manager** ⭐ | Publish digital newspapers and magazines from images or PDFs, with a fast reader: zoom, full screen, archive calendar, page sharing and reader stats | ![Installs](https://img.shields.io/wordpress/plugin/installs/sk-epaper-manager?style=flat-square&label=installs&color=2EA44F) ![Rating](https://img.shields.io/wordpress/plugin/rating/sk-epaper-manager?style=flat-square&color=F5A623) ![Version](https://img.shields.io/wordpress/plugin/v/sk-epaper-manager?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/sk-epaper-manager/) · [GitHub](https://github.com/shrikantgaur/sk-epaper-manager) |
+| 📋 **Hindi Paste Converter** 🆕 | Paste Kruti Dev text from Word into WordPress and it becomes Unicode Hindi. Converts both ways, right in the browser | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-hindi-paste-converter?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-hindi-paste-converter/) · [GitHub](https://github.com/shrikantgaur/shrikant-hindi-paste-converter) · [Video](https://youtu.be/Vr0L6861gLs) |
 | 👍 **Article Engagement** | 1-click likes, email-optional guest comments, privacy-friendly share bar and mobile sticky action bar, with a REST API for apps | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-article-engagement?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-article-engagement/) · [GitHub](https://github.com/shrikantgaur/shrikant-article-engagement) |
 | 🔗 **Short Links** | Self-hosted branded URL shortener with click analytics, A/B split redirects, password links, expiry, UTM builder and CSV export | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-short-links?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-short-links/) · [GitHub](https://github.com/shrikantgaur/shrikant-short-links) |
 | ✍️ **Social Post Builder** | Turns multiple WordPress posts into ready-to-share social media messages in one click | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-social-post-builder?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-social-post-builder/) · [GitHub](https://github.com/shrikantgaur/shrikant-social-post-builder) |
 | 🌐 **Newsglot** | Multilingual news toolkit for WordPress news sites | ![Version](https://img.shields.io/wordpress/plugin/v/newsglot-multilingual-news-toolkit?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/newsglot-multilingual-news-toolkit/) |
-| 📊 **Visitor Tracker** | Lightweight visitor tracking for WordPress sites | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-visitor-tracker?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-visitor-tracker/) |
+| 📊 **Visitor Tracker** | Lightweight visitor tracking for WordPress sites | ![Version](https://img.shields.io/wordpress/plugin/v/shrikant-visitor-tracker?style=flat-square) | [WordPress.org](https://wordpress.org/plugins/shrikant-visitor-tracker/) · [GitHub](https://github.com/shrikantgaur/shrikant-visitor-tracker) |
  
 #### 🎨 WordPress Theme
 | Theme | What it does | Stats | Links |
